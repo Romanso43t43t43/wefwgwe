@@ -1,0 +1,312 @@
+Uri: https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\npm\@tailwindcss\browser@4
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9aX8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Uw-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Uw-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC70w-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC70w-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Ew-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Ew-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QiA8.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabWmT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabWmT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbGmT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbGmT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEammT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEammT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbWmT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbWmT.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtammT.ttf
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtammT.ttf
+Content Type: font/ttf
+
+Uri: https://gymgymww.vercel.app/
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\index.htm
+Content Type: text/html
+
+Uri: https://gymgymww.vercel.app/ajax/assets/photo_2025-05-13_21-15-51.png
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\assets\photo_2025-05-13_21-15-51.png
+Content Type: image/png
+
+Uri: https://gymgymww.vercel.app/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\OwlCarousel2\2.3.4\assets\owl.carousel.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\OwlCarousel2\2.3.4\assets\owl.theme.default.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/ajax/libs/OwlCarousel2/2.3.4/assets/owl.video.play.png
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\OwlCarousel2\2.3.4\assets\owl.video.play.png
+Content Type: image/png
+
+Uri: https://gymgymww.vercel.app/ajax/libs/OwlCarousel2/2.3.4/assets/romanww.png
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\OwlCarousel2\2.3.4\assets\romanww.png
+Content Type: image/png
+
+Uri: https://gymgymww.vercel.app/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\OwlCarousel2\2.3.4\owl.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/ajax/libs/smoothscroll/1.4.10/SmoothScroll.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\ajax\libs\smoothscroll\1.4.10\SmoothScroll.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/css/highlight.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css\highlight.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/css/tilda-animation-2.0.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css\tilda-animation-2.0.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/css/tilda-forms-1.0.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css\tilda-forms-1.0.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/css/tilda-grid-3.0.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css\tilda-grid-3.0.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/css/tilda-popup-1.1.min.css
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\css\tilda-popup-1.1.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/index.htm
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\index-1.htm
+Content Type: text/html
+
+Uri: https://gymgymww.vercel.app/js/highlight.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\highlight.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/jquery-1.10.2.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\jquery-1.10.2.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-animation-2.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-animation-2.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-animation-sbs-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-animation-sbs-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-events-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-events-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-fallback-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-fallback-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-forms-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-forms-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-lazyload-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-lazyload-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-menu-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-menu-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-polyfill-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-polyfill-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-popup-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-popup-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-scripts-3.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-scripts-3.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-skiplink-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-skiplink-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-submenublocks-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-submenublocks-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-zero-1.1.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-zero-1.1.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-zero-forms-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-zero-forms-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-zero-scale-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-zero-scale-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/js/tilda-zero-video-1.0.min.js
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\js\tilda-zero-video-1.0.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/kalc_cal.html
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\kalc_cal.html
+Content Type: text/html
+
+Uri: https://gymgymww.vercel.app/tild3666-6166-4237-a633-356563343930/Gilroy-Thin.woff
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tild3666-6166-4237-a633-356563343930\Gilroy-Thin.woff
+Content Type: font/woff
+
+Uri: https://gymgymww.vercel.app/tild3830-3437-4166-b531-613933643337/Gilroy-UltraLight.woff
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tild3830-3437-4166-b531-613933643337\Gilroy-UltraLight.woff
+Content Type: font/woff
+
+Uri: https://gymgymww.vercel.app/tild6439-6563-4734-a461-353836303363/bebasneuebold.woff
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tild6439-6563-4734-a461-353836303363\bebasneuebold.woff
+Content Type: font/woff
+
+Uri: https://gymgymww.vercel.app/tilda-blocks-page23741111.min.css?t=1705123563
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tilda-blocks-page23741111.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/tilda-blocks-page23741111.min.js?t=1705123563
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tilda-blocks-page23741111.min.js
+Content Type: application/javascript
+
+Uri: https://gymgymww.vercel.app/tilda-blocks-page24001168.min.css?t=1700530114
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tilda-blocks-page24001168.min.css
+Content Type: text/css
+
+Uri: https://gymgymww.vercel.app/tilda-blocks-page24001168.min.js?t=1700530114
+File Name: C:\Downloaded Web Sites\gymgymww.vercel.app\tilda-blocks-page24001168.min.js
+Content Type: application/javascript
+
